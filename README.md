@@ -2,237 +2,228 @@
 ### The Future of Campus Careers
 
 <p align="center">
-  <strong>Bridging the Gap Between Talent and Opportunity</strong>
+  **A Smart Campus Placement & Recruitment Management System**
+  <br/>
+  Connecting Students, Recruiters & Training and Placement Officers
 </p>
 
 <p align="center">
-  A Smart Campus Placement & Recruitment Management System
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-Academic%20Capstone-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  ![Project](https://img.shields.io/badge/Project-Academic%20Capstone-8B5CF6?style=for-the-badge)
+  ![React](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+  ![Node](https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+  ![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 </p>
 
 ---
 
-## 🎓 Project Information
+# 🎓 Project Information
 
-| Detail | Information |
+| Academic Detail | Information |
 |:---|:---|
-| **Project Name** | Placvora – The Future of Campus Careers |
+| **Project Title** | Placvora – The Future of Campus Careers |
 | **Developed By** | Alaysha Gupta |
 | **Roll Number** | 2501010113 |
-| **Degree** | B.Tech |
-| **Department** | Computer Science & Engineering (Core) |
+| **Programme** | B.Tech |
+| **Branch** | Computer Science & Engineering (Core) |
 | **Section** | A |
+| **Course** | Web Development 3 |
 | **Project Type** | Capstone Project |
 
 ---
 
-## 🌟 About The Project
+# A. PROBLEM STATEMENT
 
-**Placvora** is a web-based Campus Placement and Recruitment Management System developed to simplify and digitize the campus recruitment process.
+## 1. Introduction
 
-Traditional placement activities often involve multiple platforms, manual coordination, scattered student records, and time-consuming communication between students, recruiters, and placement officers.
+Campus placement is an important part of a student's academic journey. However, managing the complete recruitment process can become complicated when students, recruiters, and Training & Placement Officers (TPOs) use separate systems or depend on manual coordination.
 
-Placvora brings all these activities together into one centralized platform.
+Traditional placement processes often involve scattered job information, manual application tracking, difficulty in managing shortlisted candidates, interview scheduling challenges, and limited centralized placement monitoring.
 
-It creates a common digital environment where:
+These issues can lead to delays, communication gaps, duplicate work, and difficulty in maintaining accurate placement records.
 
-- Students can discover job opportunities and track their applications.
-- Recruiters can publish job openings, manage applicants, and schedule interviews.
-- Training & Placement Officers can monitor placement activities and access centralized reports.
+## 2. Problem Definition
 
-**Our Vision:** To make campus recruitment smarter, simpler, more transparent, and more organized.
+The absence of a unified placement management platform creates difficulties for all participants:
+
+- **Students** may struggle to find relevant job opportunities and track their application progress.
+- **Recruiters** may find it difficult to manage job postings, review applications, shortlist candidates, and schedule interviews efficiently.
+- **TPOs** may face challenges in monitoring students, companies, placement drives, and interview activities from a centralized location.
+
+## 3. Target Users
+
+Placvora is designed for three primary actors:
+
+1. Students seeking internships and placement opportunities.
+2. Recruiters and companies hiring students.
+3. Training & Placement Officers responsible for managing campus recruitment activities.
+
+## 4. Need for the Application
+
+A centralized digital platform is needed to:
+
+- Organize placement-related activities.
+- Reduce manual coordination.
+- Improve transparency in application tracking.
+- Simplify communication between students and recruiters.
+- Make interview scheduling easier.
+- Provide placement officers with a centralized overview of recruitment activities.
+
+**Placvora addresses these challenges through a unified web-based campus placement management system.**
 
 ---
 
-## ✨ Core Features
+# B. SOLUTION & TECHNOLOGY STACK
 
-### 🎓 01. Student Portal
+## 1. Proposed Solution
 
-A dedicated space for students to manage their placement journey.
+Placvora provides a centralized platform with three role-based portals: Student, Recruiter, and TPO.
 
-- Secure student registration and login.
+Each actor gets access to a dedicated dashboard and features according to their role.
+
+The application uses a React frontend, a Node.js and Express backend, and MongoDB for database management. REST APIs connect the frontend with the backend, while JWT-based authentication protects authorized operations.
+
+## 2. Features and Functionalities
+
+### 🎓 Student Portal
+
+- Student registration and login.
 - Personalized student dashboard.
-- Explore available job opportunities.
-- Apply for active placement drives.
+- Browse active job opportunities.
+- Apply for available jobs.
+- View personal applications.
 - Track application status.
-- View shortlisted and rejected applications.
-- Check scheduled interviews and interview details.
+- View scheduled interviews.
+- Access interview details such as date, time, mode, meeting link, or location.
 
-### 🏢 02. Recruiter Portal
-
-A recruitment management workspace for companies and hiring teams.
+### 🏢 Recruiter Portal
 
 - Recruiter registration and login.
 - Personalized recruiter dashboard.
-- Create and publish job openings.
-- Manage existing job postings.
-- View student applications.
-- Shortlist or reject applicants.
-- Schedule candidate interviews.
-- View scheduled interview details.
+- Post new job opportunities.
+- View and manage posted jobs.
+- View applicants for recruiter-owned jobs.
+- Shortlist candidates.
+- Reject candidates.
+- Schedule interviews for shortlisted applicants.
+- View scheduled interviews.
 
-### 🛡️ 03. TPO / Administrator Portal
+### 🛡️ TPO / Administrator Portal
 
-A centralized administrative dashboard for placement monitoring.
-
-- Secure TPO authentication.
-- Overview of placement activities.
-- Monitor registered students.
-- View registered companies and recruiters.
-- Track placement drives and job postings.
+- Secure TPO login.
+- Centralized placement overview.
+- View total registered students.
+- View registered recruiters and companies.
+- Monitor active job postings.
+- Track total applications.
 - Monitor scheduled interviews.
+- View student and company information.
 - Access placement reports.
-- Search and refresh dashboard information.
 
----
+## 3. Technology Stack
 
-## 🔄 How Placvora Works
-
-```text
-              PLACVORA PLATFORM
-                     |
-        +------------+------------+
-        |            |            |
-     STUDENT      RECRUITER       TPO
-        |            |            |
-   Explore Jobs   Post Jobs    Monitor Data
-        |            |            |
-   Apply for Job  View Applicants Reports
-        |            |            |
-   Track Status   Shortlist     Placement
-        |            |          Overview
-        +------------+------------+
-                     |
-              INTERVIEW PROCESS
-                     |
-            Interview Scheduling
-                     |
-             Student Notification
-              Through Dashboard
-```
-
----
-
-## 🧰 Technology Stack
-
-Placvora uses modern web technologies to provide a full-stack application.
-
-| Technology | Application |
+| Technology | Purpose in Placvora |
 |:---|:---|
-| React.js | Interactive frontend |
-| Vite | Frontend development and build tool |
-| CSS | User interface styling |
-| Lucide React | Interface icons |
-| Node.js | Server-side runtime |
-| Express.js | REST API development |
-| MongoDB | Database |
-| Mongoose | Database modeling |
-| JSON Web Token (JWT) | Authentication |
-| bcryptjs | Password hashing |
+| React.js | Builds the interactive frontend and role-based dashboards. |
+| Vite | Provides frontend development and build tooling. |
+| JavaScript | Implements application logic and API communication. |
+| CSS | Styles the user interface and dashboard layouts. |
+| Lucide React | Provides interface icons. |
+| Node.js | Runs the backend JavaScript environment. |
+| Express.js | Creates REST API routes and handles HTTP requests. |
+| MongoDB | Stores students, recruiters, jobs, applications, interviews, and TPO data. |
+| Mongoose | Defines database schemas and manages MongoDB operations. |
+| JSON Web Token | Handles authenticated access to protected APIs. |
+| bcryptjs | Hashes passwords before storing them. |
+| Git & GitHub | Provides source-code version control and project hosting. |
+| MongoDB Compass | Provides a graphical interface to inspect and manage the local MongoDB database. |
 
----
-
-## 🏗️ System Architecture
+## 4. System Architecture
 
 Placvora follows a client-server architecture.
 
-**Frontend Layer**
-- React-based user interface.
-- Separate portals for Students, Recruiters, and TPO.
-- API communication with the backend.
-
-**Backend Layer**
-- Express.js REST APIs.
-- Authentication and authorization middleware.
-- Controllers for jobs, applications, interviews, and dashboards.
-
-**Database Layer**
-- MongoDB collections for students, recruiters, TPOs, jobs, applications, and interviews.
-- Mongoose models for structured data management.
-
----
-
-## 📂 Project Structure
-
 ```text
-Placvora/
-│
-├── backend/
-│   ├── controllers/
-│   │   ├── applicationController.js
-│   │   ├── authController.js
-│   │   ├── interviewController.js
-│   │   ├── jobController.js
-│   │   ├── recruiterController.js
-│   │   ├── tpoAuthController.js
-│   │   └── tpoController.js
-│   │
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── .env
-│   ├── server.js
-│   └── package.json
-│
-├── Placvora/
-│   └── frontend/
-│       ├── public/
-│       ├── src/
-│       │   ├── assets/
-│       │   ├── pages/
-│       │   │   ├── LandingPage.jsx
-│       │   │   ├── StudentAuth.jsx
-│       │   │   ├── StudentDashboard.jsx
-│       │   │   ├── RecruiterAuth.jsx
-│       │   │   ├── RecruiterDashboard.jsx
-│       │   │   ├── TPOAuth.jsx
-│       │   │   └── TPODashboard.jsx
-│       │   ├── App.jsx
-│       │   ├── App.css
-│       │   └── index.css
-│       └── package.json
-│
-└── README.md
+             STUDENT / RECRUITER / TPO
+                         |
+                         v
+                REACT FRONTEND
+                  (Vite + CSS)
+                         |
+                    REST APIs
+                         |
+                         v
+               NODE.JS + EXPRESS
+                         |
+             Authentication Middleware
+                         |
+             Controllers and Business Logic
+                         |
+                         v
+                  MONGOOSE ODM
+                         |
+                         v
+                    MONGODB
 ```
 
+## 5. Database Models
+
+The application uses the following Mongoose models:
+
+| Model | Purpose |
+|:---|:---|
+| Student | Stores student account and profile information. |
+| Recruiter | Stores recruiter and company account information. |
+| TPO | Stores TPO account information. |
+| Job | Stores job postings created by recruiters. |
+| Application | Stores student applications and their statuses. |
+| Interview | Stores interview scheduling and related information. |
+
+## 6. Application Workflow
+
+1. A student registers and logs into the platform.
+2. The student explores active job postings.
+3. The student applies for a suitable job.
+4. The recruiter views applications for their own jobs.
+5. The recruiter shortlists or rejects applicants.
+6. The recruiter schedules an interview for a shortlisted applicant.
+7. The student views interview information in their dashboard.
+8. The TPO monitors placement activities through the administrator dashboard.
+
 ---
 
-## ⚙️ Installation & Setup
+# C. HOW TO RUN THE APPLICATION
 
-Follow these instructions to run the project on your local machine.
+Follow the instructions below to clone and run Placvora locally.
 
-### Prerequisites
+## 1. Prerequisites
 
-Make sure you have installed:
+Install the following software:
 
-- Node.js
-- npm
+- Node.js and npm
 - Git
 - MongoDB Community Server
-- MongoDB Compass (for database management)
+- MongoDB Compass (recommended for database management)
+- Visual Studio Code (recommended editor)
 
-### Step 1 — Clone the Repository
+## 2. Clone the Repository
 
 ```bash
 git clone https://github.com/alayshagupta07/Placvora---the-future-of-campus-careers.git
 ```
 
-### Step 2 — Backend Setup
+Open the cloned project folder in Visual Studio Code.
 
-Open a terminal and execute:
+## 3. Backend Setup
+
+Open a terminal:
 
 ```bash
-cd Placvora---the-future-of-campus-careers/backend
+cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend directory:
+Create a `.env` file inside the `backend` folder.
+
+Add the following configuration:
 
 ```env
 PORT=5000
@@ -240,64 +231,863 @@ MONGO_URI=mongodb://127.0.0.1:27017/placvora
 JWT_SECRET=your_long_random_secret
 ```
 
-Start the backend server:
+Replace `your_long_random_secret` with a strong, private secret.
+
+### Database Setup
+
+1. Install and start MongoDB Community Server.
+2. Open MongoDB Compass.
+3. Connect using:
+
+```text
+mongodb://127.0.0.1:27017
+```
+
+4. The application uses the database name `placvora`.
+5. Mongoose creates the database and collections when data is first written.
+
+### Start the Backend
 
 ```bash
 npm run dev
 ```
 
-Backend URL:
+The backend runs at:
 
-`http://localhost:5000`
+```text
+http://localhost:5000
+```
 
-### Step 3 — Frontend Setup
+## 4. Frontend Setup
 
-Open another terminal:
+Open a second terminal.
+
+Navigate to the frontend directory from the project root:
 
 ```bash
-cd Placvora---the-future-of-campus-careers/Placvora/frontend
+cd Placvora/frontend
 npm install
+```
+
+Start the frontend:
+
+```bash
 npm run dev
 ```
 
-Open the local URL shown in your terminal, usually:
+Vite will display the frontend URL, usually:
 
-`http://localhost:5173`
+```text
+http://localhost:5173
+```
+
+## 5. Application Routes
+
+| Portal | Local URL |
+|:---|:---|
+| Landing Page | `http://localhost:5173/` |
+| Student Login | `http://localhost:5173/student-auth` |
+| Student Dashboard | `http://localhost:5173/student` |
+| Recruiter Login | `http://localhost:5173/recruiter-auth` |
+| Recruiter Dashboard | `http://localhost:5173/recruiter` |
+| TPO Login | `http://localhost:5173/tpo-auth` |
+| TPO Dashboard | `http://localhost:5173/tpo` |
+
+**Note:** A valid account and authentication token are required to access protected dashboards. TPO accounts are not publicly registered through the application.
 
 ---
 
-## 🔐 Security & Authentication
+# D. ACTORS / USER ROLES
 
-Security is an important part of Placvora.
+Placvora consists of three primary actors. Each actor has separate authentication and role-specific permissions.
+
+## 1. Student
+
+**Purpose:** To explore job opportunities and manage the placement application journey.
+
+**Responsibilities and permissions:**
+
+- Register a student account.
+- Log into the student portal.
+- View active job postings.
+- Apply for jobs.
+- View personal applications.
+- Track application status.
+- View scheduled interviews.
+
+**Restricted operations:**
+
+- Cannot create or manage recruiter job postings.
+- Cannot view other students' private application information.
+- Cannot shortlist or reject applicants.
+- Cannot access TPO administrative APIs.
+
+## 2. Recruiter
+
+**Purpose:** To manage recruitment activities and select suitable candidates.
+
+**Responsibilities and permissions:**
+
+- Register a recruiter account.
+- Log into the recruiter portal.
+- Create job postings.
+- View their own job postings.
+- View applicants for their jobs.
+- Shortlist or reject candidates.
+- Schedule interviews.
+- View scheduled interviews.
+
+**Restricted operations:**
+
+- Cannot access another recruiter's private job management data.
+- Cannot access student-only or TPO-only protected operations.
+- Cannot access TPO administrative APIs.
+
+## 3. TPO / Administrator
+
+**Purpose:** To monitor and manage the overall placement activities of the institution.
+
+**Responsibilities and permissions:**
+
+- Log into the TPO portal.
+- View placement statistics.
+- Monitor student records.
+- Monitor recruiter and company records.
+- View job postings.
+- Monitor applications and interviews.
+- Access placement reports.
+
+**Restricted operations:**
+
+- TPO access requires an authorized account.
+- Public TPO registration is not exposed by the application.
+
+---
+
+# E. ACTOR-WISE API DOCUMENTATION
+
+The backend exposes REST APIs under the `/api` prefix.
+
+## API Authentication
+
+Protected endpoints use JWT-based Bearer authentication.
+
+Include the following HTTP header:
+
+```http
+Authorization: Bearer YOUR_JWT_TOKEN
+Content-Type: application/json
+```
+
+A valid token for the relevant role is required.
+
+**Important:** Student, Recruiter, and TPO tokens are role-specific. A token for one role should not be used to access another role's protected APIs.
+
+## 1. Student APIs
+
+Base URL:
+
+```text
+http://localhost:5000/api/auth
+```
+
+| Method | Endpoint | Purpose | Authentication |
+|:---|:---|:---|:---|
+| POST | `/api/auth/register` | Register a new student. | Public |
+| POST | `/api/auth/login` | Authenticate a student. | Public |
+| GET | `/api/auth/profile` | Retrieve the logged-in student's profile. | Student JWT |
+
+### 1.1 Student Registration
+
+**Endpoint:** `POST /api/auth/register`
+
+**Purpose:** Creates a student account.
+
+**Example Request:**
+
+```json
+{
+  "name": "Aarav Sharma",
+  "email": "aarav@example.com",
+  "password": "Student@123",
+  "course": "B.Tech CSE",
+  "skills": ["JavaScript", "React", "Node.js"]
+}
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "message": "Student registered successfully",
+  "token": "JWT_TOKEN",
+  "student": {
+    "_id": "STUDENT_ID",
+    "name": "Aarav Sharma",
+    "email": "aarav@example.com"
+  }
+}
+```
+
+### 1.2 Student Login
+
+**Endpoint:** `POST /api/auth/login`
+
+**Purpose:** Authenticates an existing student.
+
+**Example Request:**
+
+```json
+{
+  "email": "aarav@example.com",
+  "password": "Student@123"
+}
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "message": "Login successful",
+  "token": "JWT_TOKEN",
+  "student": {
+    "_id": "STUDENT_ID",
+    "name": "Aarav Sharma",
+    "email": "aarav@example.com"
+  }
+}
+```
+
+### 1.3 Get Student Profile
+
+**Endpoint:** `GET /api/auth/profile`
+
+**Purpose:** Retrieves the authenticated student's profile.
+
+**Authentication:** Student JWT required.
+
+**Example Request:**
+
+```http
+GET /api/auth/profile
+Authorization: Bearer STUDENT_JWT_TOKEN
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "student": {
+    "_id": "STUDENT_ID",
+    "name": "Aarav Sharma",
+    "email": "aarav@example.com",
+    "course": "B.Tech CSE",
+    "skills": ["JavaScript", "React", "Node.js"]
+  }
+}
+```
+
+## 2. Recruiter APIs
+
+Base URL:
+
+```text
+http://localhost:5000/api/recruiter
+```
+
+| Method | Endpoint | Purpose | Authentication |
+|:---|:---|:---|:---|
+| POST | `/api/recruiter/register` | Register a recruiter. | Public |
+| POST | `/api/recruiter/login` | Authenticate a recruiter. | Public |
+
+### 2.1 Recruiter Registration
+
+**Endpoint:** `POST /api/recruiter/register`
+
+**Purpose:** Creates a recruiter account.
+
+**Example Request:**
+
+```json
+{
+  "recruiterName": "Rahul Verma",
+  "companyName": "Tech Solutions",
+  "email": "rahul@techsolutions.com",
+  "password": "Recruiter@123",
+  "companyWebsite": "https://example.com",
+  "industry": "Information Technology"
+}
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "message": "Recruiter registered successfully"
+}
+```
+
+### 2.2 Recruiter Login
+
+**Endpoint:** `POST /api/recruiter/login`
+
+**Purpose:** Authenticates a registered recruiter.
+
+**Example Request:**
+
+```json
+{
+  "email": "rahul@techsolutions.com",
+  "password": "Recruiter@123"
+}
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "message": "Login successful",
+  "token": "RECRUITER_JWT_TOKEN",
+  "recruiter": {
+    "_id": "RECRUITER_ID",
+    "recruiterName": "Rahul Verma",
+    "companyName": "Tech Solutions",
+    "email": "rahul@techsolutions.com"
+  }
+}
+```
+
+## 3. Job Management APIs
+
+These APIs support job discovery for students and job management for recruiters.
+
+| Method | Endpoint | Purpose | Authentication |
+|:---|:---|:---|:---|
+| GET | `/api/jobs/active` | View active job postings. | Public |
+| POST | `/api/jobs` | Create a job posting. | Recruiter JWT |
+| GET | `/api/jobs` | View jobs posted by the authenticated recruiter. | Recruiter JWT |
+
+### 3.1 View Active Jobs
+
+**Endpoint:** `GET /api/jobs/active`
+
+**Purpose:** Returns active job opportunities available to students.
+
+**Example Request:**
+
+```http
+GET /api/jobs/active
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "jobs": [
+    {
+      "_id": "JOB_ID",
+      "title": "Frontend Developer",
+      "department": "Engineering",
+      "location": "Delhi",
+      "type": "Full-time",
+      "description": "React development opportunity",
+      "status": "Active"
+    }
+  ]
+}
+```
+
+### 3.2 Create a Job
+
+**Endpoint:** `POST /api/jobs`
+
+**Purpose:** Allows an authenticated recruiter to publish a job.
+
+**Authentication:** Recruiter JWT required.
+
+**Example Request:**
+
+```http
+POST /api/jobs
+Authorization: Bearer RECRUITER_JWT_TOKEN
+Content-Type: application/json
+```
+
+```json
+{
+  "title": "Frontend Developer",
+  "department": "Engineering",
+  "location": "Delhi",
+  "type": "Full-time",
+  "description": "Looking for a React developer."
+}
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "message": "Job created successfully",
+  "job": {
+    "_id": "JOB_ID",
+    "title": "Frontend Developer",
+    "department": "Engineering",
+    "location": "Delhi",
+    "type": "Full-time",
+    "status": "Active"
+  }
+}
+```
+
+### 3.3 View Recruiter's Jobs
+
+**Endpoint:** `GET /api/jobs`
+
+**Purpose:** Retrieves jobs belonging to the authenticated recruiter.
+
+**Authentication:** Recruiter JWT required.
+
+**Example Request:**
+
+```http
+GET /api/jobs
+Authorization: Bearer RECRUITER_JWT_TOKEN
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "jobs": [
+    {
+      "_id": "JOB_ID",
+      "title": "Frontend Developer",
+      "department": "Engineering",
+      "location": "Delhi",
+      "status": "Active"
+    }
+  ]
+}
+```
+
+## 4. Application Management APIs
+
+Base URL:
+
+```text
+http://localhost:5000/api/applications
+```
+
+| Method | Endpoint | Purpose | Authentication |
+|:---|:---|:---|:---|
+| POST | `/api/applications/:jobId` | Apply for a job. | Student JWT |
+| GET | `/api/applications/my` | View personal applications. | Student JWT |
+| GET | `/api/applications/recruiter` | View applicants for recruiter's jobs. | Recruiter JWT |
+| PATCH | `/api/applications/:applicationId/status` | Update an applicant's status. | Recruiter JWT |
+
+### 4.1 Apply for a Job
+
+**Endpoint:** `POST /api/applications/:jobId`
+
+**Purpose:** Submits an application for a selected active job.
+
+**Authentication:** Student JWT required.
+
+**Example Request:**
+
+```http
+POST /api/applications/JOB_ID
+Authorization: Bearer STUDENT_JWT_TOKEN
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "message": "Application submitted successfully",
+  "application": {
+    "_id": "APPLICATION_ID",
+    "job": "JOB_ID",
+    "student": "STUDENT_ID",
+    "status": "Pending"
+  }
+}
+```
+
+### 4.2 View My Applications
+
+**Endpoint:** `GET /api/applications/my`
+
+**Purpose:** Retrieves applications submitted by the logged-in student.
+
+**Authentication:** Student JWT required.
+
+**Example Request:**
+
+```http
+GET /api/applications/my
+Authorization: Bearer STUDENT_JWT_TOKEN
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "applications": [
+    {
+      "_id": "APPLICATION_ID",
+      "status": "Pending",
+      "job": {
+        "_id": "JOB_ID",
+        "title": "Frontend Developer",
+        "department": "Engineering",
+        "location": "Delhi"
+      }
+    }
+  ]
+}
+```
+
+### 4.3 View Recruiter Applicants
+
+**Endpoint:** `GET /api/applications/recruiter`
+
+**Purpose:** Retrieves applications for jobs owned by the authenticated recruiter.
+
+**Authentication:** Recruiter JWT required.
+
+**Example Request:**
+
+```http
+GET /api/applications/recruiter
+Authorization: Bearer RECRUITER_JWT_TOKEN
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "applications": [
+    {
+      "_id": "APPLICATION_ID",
+      "status": "Pending",
+      "student": {
+        "_id": "STUDENT_ID",
+        "name": "Aarav Sharma",
+        "email": "aarav@example.com",
+        "course": "B.Tech CSE"
+      },
+      "job": {
+        "_id": "JOB_ID",
+        "title": "Frontend Developer"
+      }
+    }
+  ]
+}
+```
+
+### 4.4 Update Application Status
+
+**Endpoint:** `PATCH /api/applications/:applicationId/status`
+
+**Purpose:** Allows a recruiter to shortlist or reject an applicant.
+
+**Authentication:** Recruiter JWT required.
+
+**Example Request:**
+
+```http
+PATCH /api/applications/APPLICATION_ID/status
+Authorization: Bearer RECRUITER_JWT_TOKEN
+Content-Type: application/json
+```
+
+```json
+{
+  "status": "Shortlisted"
+}
+```
+
+Other supported status values:
+
+- `Pending`
+- `Shortlisted`
+- `Rejected`
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "message": "Application status updated successfully"
+}
+```
+
+## 5. Interview Management APIs
+
+Base URL:
+
+```text
+http://localhost:5000/api/interviews
+```
+
+| Method | Endpoint | Purpose | Authentication |
+|:---|:---|:---|:---|
+| POST | `/api/interviews/:applicationId` | Schedule an interview. | Recruiter JWT |
+| GET | `/api/interviews/my` | View student's interviews. | Student JWT |
+| GET | `/api/interviews/recruiter` | View recruiter's interviews. | Recruiter JWT |
+
+### 5.1 Schedule an Interview
+
+**Endpoint:** `POST /api/interviews/:applicationId`
+
+**Purpose:** Schedules an interview for an applicant belonging to the authenticated recruiter's job.
+
+**Authentication:** Recruiter JWT required.
+
+**Example Request:**
+
+```http
+POST /api/interviews/APPLICATION_ID
+Authorization: Bearer RECRUITER_JWT_TOKEN
+Content-Type: application/json
+```
+
+```json
+{
+  "date": "2026-12-15",
+  "time": "10:30",
+  "mode": "Online",
+  "meetingLink": "https://meet.example.com/interview",
+  "location": ""
+}
+```
+
+For an offline interview, the mode can be `Offline` and a physical location can be provided.
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "message": "Interview scheduled successfully",
+  "interview": {
+    "_id": "INTERVIEW_ID",
+    "application": "APPLICATION_ID",
+    "date": "2026-12-15",
+    "time": "10:30",
+    "mode": "Online",
+    "status": "Scheduled"
+  }
+}
+```
+
+### 5.2 View Student Interviews
+
+**Endpoint:** `GET /api/interviews/my`
+
+**Purpose:** Retrieves interviews scheduled for the authenticated student.
+
+**Authentication:** Student JWT required.
+
+**Example Request:**
+
+```http
+GET /api/interviews/my
+Authorization: Bearer STUDENT_JWT_TOKEN
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "interviews": [
+    {
+      "_id": "INTERVIEW_ID",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "mode": "Online",
+      "status": "Scheduled",
+      "meetingLink": "https://meet.example.com/interview"
+    }
+  ]
+}
+```
+
+### 5.3 View Recruiter Interviews
+
+**Endpoint:** `GET /api/interviews/recruiter`
+
+**Purpose:** Retrieves interviews scheduled by the authenticated recruiter.
+
+**Authentication:** Recruiter JWT required.
+
+**Example Request:**
+
+```http
+GET /api/interviews/recruiter
+Authorization: Bearer RECRUITER_JWT_TOKEN
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "interviews": [
+    {
+      "_id": "INTERVIEW_ID",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "mode": "Online",
+      "status": "Scheduled"
+    }
+  ]
+}
+```
+
+## 6. TPO / Administrator APIs
+
+Base URL:
+
+```text
+http://localhost:5000/api/tpo-auth
+```
+
+TPO dashboard APIs use:
+
+```text
+http://localhost:5000/api/tpo
+```
+
+| Method | Endpoint | Purpose | Authentication |
+|:---|:---|:---|:---|
+| POST | `/api/tpo-auth/login` | Authenticate a TPO account. | Public login |
+| GET | `/api/tpo/overview` | Retrieve placement overview and dashboard information. | TPO JWT |
+
+**Note:** Public TPO registration is disabled. TPO accounts must be provisioned through an authorized setup process.
+
+### 6.1 TPO Login
+
+**Endpoint:** `POST /api/tpo-auth/login`
+
+**Purpose:** Authenticates an authorized TPO account.
+
+**Example Request:**
+
+```http
+POST /api/tpo-auth/login
+Content-Type: application/json
+```
+
+```json
+{
+  "email": "tpo@example.com",
+  "password": "YOUR_TPO_PASSWORD"
+}
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "message": "Login successful",
+  "token": "TPO_JWT_TOKEN",
+  "tpo": {
+    "name": "Placement Officer",
+    "email": "tpo@example.com"
+  }
+}
+```
+
+### 6.2 Get TPO Dashboard Overview
+
+**Endpoint:** `GET /api/tpo/overview`
+
+**Purpose:** Retrieves centralized placement statistics and related records.
+
+**Authentication:** TPO JWT required.
+
+**Example Request:**
+
+```http
+GET /api/tpo/overview
+Authorization: Bearer TPO_JWT_TOKEN
+```
+
+**Expected Response (representative):**
+
+```json
+{
+  "success": true,
+  "stats": {
+    "totalStudents": 120,
+    "totalRecruiters": 15,
+    "activeJobs": 8,
+    "totalApplications": 75,
+    "scheduledInterviews": 20
+  },
+  "students": [],
+  "recruiters": [],
+  "jobs": [],
+  "interviews": [],
+  "recentApplications": []
+}
+```
+
+The actual statistics and records depend on the data stored in the database.
+
+---
+
+# API STATUS & SECURITY NOTES
+
+- Public endpoints do not require a JWT.
+- Protected endpoints require a valid Bearer token.
+- Student APIs use student authentication.
+- Recruiter APIs use recruiter authentication.
+- TPO APIs use TPO authentication.
+- Recruiters can manage only their own job-related recruitment activities.
+- Students can access their own applications and interviews.
+- Application statuses are `Pending`, `Shortlisted`, and `Rejected`.
+- Interview statuses include `Scheduled`, `Completed`, and `Cancelled`.
+- Job status includes `Active` and `Closed`.
+- Duplicate applications for the same job by the same student are prevented by a unique database index.
+
+**Response examples in this document are illustrative API examples.** Dynamic IDs, database records, and optional populated fields vary according to the actual database state.
+
+---
+
+# 🔐 SECURITY & CONFIGURATION
 
 - Passwords are hashed using bcryptjs.
-- JWT-based authentication is implemented.
-- Protected API routes verify user authorization.
-- Separate authentication flows are provided for different user roles.
-- Environment variables are used for sensitive configuration.
-- `.env` files and `node_modules` are excluded from Git tracking.
+- JWT is used for authenticated API access.
+- Role-specific middleware protects student, recruiter, and TPO routes.
+- Sensitive configuration is stored in environment variables.
+- `.env` files and `node_modules` are excluded through `.gitignore`.
 
-**Note:** Never publish database credentials, JWT secrets, or private demo account passwords in a public repository.
-
----
-
-## 🎯 Project Objectives
-
-1. Digitize the campus placement process.
-2. Provide a centralized recruitment platform.
-3. Simplify communication between students and recruiters.
-4. Improve application and interview tracking.
-5. Help placement officers monitor recruitment activities.
-6. Reduce manual placement coordination.
+Never publish database credentials, JWT secrets, private account passwords, or production environment variables in a public GitHub repository.
 
 ---
 
-## 🚀 Future Enhancements
+# 🚀 FUTURE ENHANCEMENTS
 
-The platform can be extended with:
+Possible future improvements include:
 
 - Resume upload and parsing.
-- AI-powered job recommendations.
+- AI-based job recommendations.
 - Automated email notifications.
 - Advanced placement analytics.
 - Online aptitude assessments.
@@ -306,20 +1096,33 @@ The platform can be extended with:
 
 ---
 
-## 👩‍💻 Developed By
+# 🎯 PROJECT OBJECTIVES
 
-### Alaysha Gupta
+1. Digitize the campus placement process.
+2. Build a centralized recruitment management system.
+3. Improve communication between students and recruiters.
+4. Simplify application and interview tracking.
+5. Help TPOs monitor placement activities.
+6. Provide an organized and efficient recruitment workflow.
+
+---
+
+# 👩‍💻 DEVELOPED BY
+
+## Alaysha Gupta
 
 **Roll Number:** 2501010113  
-**B.Tech – Computer Science & Engineering (Core)**  
-**Section:** A
+**Programme:** B.Tech  
+**Branch:** Computer Science & Engineering (Core)  
+**Section:** A  
+**Course:** Web Development 3
 
-Academic Capstone Project
+**Project:** Placvora – The Future of Campus Careers
 
 ---
 
 <p align="center">
-  <strong>💜 PLACVORA</strong>
+  💜 **PLACVORA**
   <br/>
   <em>Connecting Talent. Empowering Careers. Transforming Campus Placements.</em>
 </p>
