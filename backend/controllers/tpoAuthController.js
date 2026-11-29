@@ -3,7 +3,7 @@ const TPO = require("../models/TPO");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 
-// TPO Register
+// TPO REGISTER
 const registerTPO = async (req, res) => {
   try {
     const { name, email, password } = req.body;
@@ -22,10 +22,14 @@ const registerTPO = async (req, res) => {
       });
     }
 
-    const existingTPO = await TPO.findOne({ email });
+    const normalizedEmail = email.toLowerCase().trim();
+
+    const existingTPO = await TPO.findOne({
+      email: normalizedEmail,
+    });
 
     if (existingTPO) {
-      return res.status(400).json({
+      return res.status(409).json({
         success: false,
         message: "TPO account already exists.",
       });
@@ -34,12 +38,12 @@ const registerTPO = async (req, res) => {
     const hashedPassword = await bcrypt.hash(password, 12);
 
     const tpo = await TPO.create({
-      name,
-      email,
+      name: name.trim(),
+      email: normalizedEmail,
       password: hashedPassword,
     });
 
-    res.status(201).json({
+    return res.status(201).json({
       success: true,
       message: "TPO registered successfully.",
       tpo: {
@@ -49,20 +53,32 @@ const registerTPO = async (req, res) => {
       },
     });
   } catch (error) {
-    res.status(500).json({
+    console.error("TPO Registration Error:", error);
+
+    return res.status(500).json({
       success: false,
       message: "TPO registration failed.",
-      error: error.message,
     });
   }
 };
 
-// TPO Login
+// TPO LOGIN
 const loginTPO = async (req, res) => {
   try {
     const { email, password } = req.body;
 
-    const tpo = await TPO.findOne({ email });
+    if (!email || !password) {
+      return res.status(400).json({
+        success: false,
+        message: "Email and password are required.",
+      });
+    }
+
+    const normalizedEmail = email.toLowerCase().trim();
+
+    const tpo = await TPO.findOne({
+      email: normalizedEmail,
+    });
 
     if (!tpo) {
       return res.status(401).json({
@@ -71,7 +87,10 @@ const loginTPO = async (req, res) => {
       });
     }
 
-    const isMatch = await bcrypt.compare(password, tpo.password);
+    const isMatch = await bcrypt.compare(
+      password,
+      tpo.password
+    );
 
     if (!isMatch) {
       return res.status(401).json({
@@ -80,13 +99,22 @@ const loginTPO = async (req, res) => {
       });
     }
 
+    if (!process.env.JWT_SECRET) {
+      throw new Error("JWT_SECRET is missing in environment variables.");
+    }
+
     const token = jwt.sign(
-      { id: tpo._id, role: "tpo" },
+      {
+        id: tpo._id,
+        role: "tpo",
+      },
       process.env.JWT_SECRET,
-      { expiresIn: "7d" }
+      {
+        expiresIn: "7d",
+      }
     );
 
-    res.status(200).json({
+    return res.status(200).json({
       success: true,
       message: "TPO login successful.",
       token,
@@ -97,12 +125,16 @@ const loginTPO = async (req, res) => {
       },
     });
   } catch (error) {
-    res.status(500).json({
+    console.error("TPO Login Error:", error);
+
+    return res.status(500).json({
       success: false,
       message: "TPO login failed.",
-      error: error.message,
     });
   }
 };
 
-module.exports = { registerTPO, loginTPO };
+module.exports = {
+  registerTPO,
+  loginTPO,
+};

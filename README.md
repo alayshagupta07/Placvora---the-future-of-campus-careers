@@ -7,12 +7,6 @@
   Connecting Students, Recruiters & Training and Placement Officers
 </p>
 
-<p align="center">
-  ![Project](https://img.shields.io/badge/Project-Academic%20Capstone-8B5CF6?style=for-the-badge)
-  ![React](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-  ![Node](https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-  ![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-</p>
 
 ---
 
